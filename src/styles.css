@@ -1,0 +1,22 @@
+/* src/styles.css */
+
+.service-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 10px;
+}
+
+.user-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 10px;
+}
+
+.list-view, .user-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.profile-page {
+  padding: 20px;
+}

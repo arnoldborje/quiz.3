@@ -1,0 +1,6 @@
+{
+  "services": [
+    { "id": 1, "name": "Roof Installation", "description": "New roof setup" },
+    { "id": 2, "name": "Gutter Cleaning", "description": "Gutter maintenance" }
+  ]
+}
